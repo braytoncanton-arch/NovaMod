@@ -1,0 +1,12 @@
+
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "novamod",
+    "name": "NovaMod",
+    "developer": "NovaMod Team",
+    "description": "A gameplay and quality-of-life mod for Geometry Dash."
+}
