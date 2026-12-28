@@ -10,15 +10,12 @@ class $modify(NovaModMenuLayer, MenuLayer) {
             return false;
         }
 
-        static bool shown = false;
-
-        if (!shown) {
-            shown = true;
+        Loader::get()->queueInMainThread([self = Ref(this)] {
             Notification::create(
                 "NovaMod is active!",
                 NotificationIcon::Info
             )->show();
-        }
+        });
 
         return true;
     }
